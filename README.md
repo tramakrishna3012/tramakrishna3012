@@ -24,10 +24,12 @@ I am passionate about building **scalable applications**, **data-driven solution
 
 ---
 
-## 📊 GitHub Stats  
+<h2 align="center">📊 GitHub Stats</h2>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tramakrishna3012&show_icons=true&theme=default)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tramakrishna3012&layout=compact&theme=default)  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tramakrishna3012&show_icons=true&theme=radical&hide_border=true&cache_seconds=1800" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tramakrishna3012&layout=compact&theme=radical&hide_border=true&cache_seconds=1800" height="180" alt="Top Languages" />
+</p>
 
 ---
 
