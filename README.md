@@ -24,14 +24,11 @@ I am passionate about building **scalable applications**, **data-driven solution
 
 ---
 
-<h2 align="center">📊 GitHub Stats & Activity</h2>
+<h2 align="center">📊 GitHub Stats & Achievements</h2>
 
 <p align="center">
-  <!-- GitHub Streak Card -->
   <img src="https://streak-stats.demolab.com?user=tramakrishna3012&theme=radical&hide_border=true" height="175" alt="GitHub Streak" />
-  
-  <!-- Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tramakrishna3012&theme=react-dark&hide_border=true" height="175" alt="Activity Graph" />
+  <img src="https://github-profile-trophy.vercel.app/?username=tramakrishna3012&theme=radical&no-frame=true&no-bg=true&margin-w=4" height="175" alt="GitHub Trophies" />
 </p>
 
 ---
