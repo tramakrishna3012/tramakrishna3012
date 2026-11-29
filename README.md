@@ -1,45 +1,40 @@
-# 👋 Hi, I'm T Rama Krishna  
+# Hi, I'm T Rama Krishna 👋
 
-🎯 **Aspiring Python Developer & Data Analyst | AI & Machine Learning Enthusiast**
+**Python & Full-Stack Developer** · B.Tech Computer Science (2025) · India
 
-I am passionate about building **scalable applications**, **data-driven solutions**, and leveraging **AI/ML** to solve real-world problems. With experience in **Python, Flask, Data Science, and Machine Learning**, I enjoy working on projects that combine **software engineering principles** with **data analysis and predictive modeling**.  
+I build backend APIs with **FastAPI, Django and Node.js**, front-ends with **React, Vue and Flutter**, and AI features with **embeddings, vector search and LLMs** — with tests, CI and real deployments.
 
----
-
-## 🛠️ Skills & Expertise  
-- **Programming:** Python, SQL, JavaScript  
-- **Frameworks & Tools:** Flask, Streamlit, Docker, Git  
-- **Databases:** MongoDB, MySQL  
-- **Data Science & ML:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, NLP  
-- **Core Competencies:** API Development, Microservices Design, Data Visualization, EDA, Model Deployment  
+[Portfolio](https://t-r-krishna.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/t-rama-krishna/) · [LeetCode](https://leetcode.com/u/tramakrishna3012/) · tramakrishna3012@gmail.com
 
 ---
 
-## 📌 Key Projects  
+## 🚀 Featured projects
 
-- **AI Chatbot** – NLP-powered chatbot for conversational interactions.  
-- **SMS Spam Classifier** – Machine learning model to classify SMS messages as spam or ham.  
-- **Credit Risk Analysis** – Built predictive models for financial risk assessment.  
-- **College Management System (Flask)** – A web-based system to manage students, courses, and administration.  
+| Project | What it is | Stack |
+|---|---|---|
+| [**KeyFlow**](https://github.com/tramakrishna3012/KeyFlow) · [live](https://keyflow.tramakrishna3012.workers.dev) | Cross-platform session recovery and real-time multi-device clipboard sync, local-first and encrypted | Flutter, Node.js, PostgreSQL, Cloudflare Workers, CI |
+| [**Spotter**](https://github.com/tramakrishna3012/spotter-weather-truck-routing) | Weather-aware truck routing with an isolated domain layer | React, TypeScript, MapLibre GL, Django REST, Docker |
+| [**Employee Attendance & Analytics API**](https://github.com/tramakrishna3012/hrone-assignment) | Attendance, regularization with an append-only audit trail, aggregation-pipeline analytics | FastAPI, MongoDB, pytest |
+| [**Offline Reconciliation Agent**](https://github.com/tramakrishna3012/Reconciliation-AI) | Record matching with sentence embeddings, FAISS and optional local LLM scoring | FastAPI, FAISS, Sentence-Transformers |
+| [**Zomato Clone**](https://github.com/tramakrishna3012/Zomato-Clone) · [live](https://zomato-clone-eight-mu.vercel.app/) | Food-delivery app with cart rules, coupons and order tracking | Django REST, Vue 3, PostgreSQL |
+| [**JARVIS**](https://github.com/tramakrishna3012/JARVIS) · [live](https://jarvis-nine-rose.vercel.app/) | AI job-application platform: discovery, resume tailoring, referrals | Next.js, FastAPI, PostgreSQL, Gemini |
+
+## 🛠️ Tech stack
+
+- **Languages:** Python, TypeScript/JavaScript, Dart, SQL
+- **Backend:** FastAPI, Django REST Framework, Node.js/Express, REST, JWT auth
+- **Frontend & mobile:** React, Next.js, Vue 3, Flutter, Tailwind CSS
+- **Data & AI:** PostgreSQL, MongoDB, SQLite, FAISS, Sentence-Transformers, LLM APIs, Pandas, scikit-learn
+- **DevOps:** Docker, GitHub Actions, Vercel, Render, Cloudflare Workers
+
+## 💼 Experience
+
+- **Data Science Intern**, Personifwy (Jun–Aug 2023)
+- **Software Engineering Virtual Experience**, J.P. Morgan via Forage (2024)
+- **Data Analytics Consulting Virtual Internship**, KPMG AU via Forage (2024)
 
 ---
-
-<h2 align="center">📊 GitHub Stats & Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=tramakrishna3012&theme=radical&hide_border=true" height="180" alt="GitHub Streak" />
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=tramakrishna3012&show_icons=true&theme=radical&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=tramakrishna3012&show_icons=true&theme=radical&hide_border=true" height="170" alt="GitHub stats" />
 </p>
----
-
-## 🌱 Currently Learning  
-- Advanced NLP and LLMs  
-- FastAPI for scalable backend systems  
-- Cloud & Deployment strategies for ML applications  
-
----
-
-## 📫 Connect With Me  
-- [LinkedIn](https://www.linkedin.com/in/t-rama-krishna)  
-- [Portfolio](https://t-r-krishna.vercel.app/)  
-- 📧 Email: tramakrishna3012@gmail.com  
